@@ -103933,8 +103933,6 @@ entities:
     - type: Transform
       pos: -13.386598,20.512804
       parent: 2
-    - type: CollisionWake
-      enabled: False
     - type: Conveyed
 - proto: FoodMeatRotten
   entities:
@@ -104050,8 +104048,6 @@ entities:
     - type: Transform
       pos: -12.522015,20.564886
       parent: 2
-    - type: CollisionWake
-      enabled: False
     - type: Conveyed
 - proto: FoodSaladWatermelonFruitBowl
   entities:
@@ -152795,7 +152791,7 @@ entities:
       content: >-
         To:    Mom
 
-        From:  Elian Voss, 
+        From:  Elian Voss,
                      Power Systems Maintenance Tech – Oasis Station
         Subject: Before I Go Under
 

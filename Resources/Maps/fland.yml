@@ -115699,16 +115699,12 @@ entities:
     - type: Transform
       pos: 131.71098,-3.6476665
       parent: 13329
-    - type: CollisionWake
-      enabled: False
     - type: Conveyed
   - uid: 34758
     components:
     - type: Transform
       pos: 131.32036,-3.2101665
       parent: 13329
-    - type: CollisionWake
-      enabled: False
     - type: Conveyed
 - proto: FoodBoxDonkpocketPizza
   entities:
@@ -116015,8 +116011,6 @@ entities:
       rot: -1.5707963267948966 rad
       pos: 130.64848,-3.0851665
       parent: 13329
-    - type: CollisionWake
-      enabled: False
     - type: Conveyed
 - proto: FoodTinMRETrash
   entities:
